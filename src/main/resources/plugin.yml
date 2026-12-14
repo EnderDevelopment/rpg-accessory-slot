@@ -1,0 +1,14 @@
+name: RPGAccessory
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+description: RPG accessory slot with six quest-only accessories.
+commands:
+  accessory:
+    description: Open the accessory slot GUI, equip/unequip accessories, or give quest rewards.
+    usage: /accessory [equip|unequip|info|give <player> <accessory>]
+    aliases: [acc]
+permissions:
+  rpgaccessory.give:
+    description: Allows granting quest accessory rewards.
+    default: op
